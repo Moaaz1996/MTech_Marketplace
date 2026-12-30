@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 0.1 |
+| Version | 0.2 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
 | Status | Draft |
@@ -22,7 +22,7 @@ How often this happens and what it costs customers today is not known yet (see Q
 - Also served: individuals who need a fix, a service, a device or a part
 - Secondary users / admins: the platform owner and staff; partners who deliver services
 - Country / region / language(s): Riyadh first, then the rest of Saudi Arabia, later other countries.
-  Arabic (RTL) and English together **(proposed)**
+  Arabic (RTL) and English from day one
 - Customer type: B2B and B2C
 
 ## 3. Current alternatives
@@ -57,7 +57,7 @@ Key capabilities:
 - **Built for companies and individuals:** quick fixes and full projects on the same platform.
 
 ## 6. Business model
-The owner is open to subscriptions or free access. The model below is **(proposed)**:
+Confirmed by the owner, except the partner row, which is **(proposed)**:
 
 | Who | Pays for |
 |---|---|
@@ -68,14 +68,12 @@ The owner is open to subscriptions or free access. The model below is **(propose
 Team members and partners may join by contract, salary, commission or a subscription with conditions.
 
 ## 7. Goals & success metrics
-The KPIs are **(proposed)**. Targets and dates are for the owner to set (Q3).
-
 | Goal | KPI | Target | By when |
 |---|---|---|---|
-| Companies use the platform to get services | Organisations with a completed paid request | To set | To set |
-| Individuals trust paid support | Completed paid fixes per month | To set | To set |
-| Customers come back | Share of organisations with a second request | To set | To set |
-| Work is done well | Average customer rating | To set | To set |
+| Companies use the platform to get services | Companies using the platform | 50 | 6 months after launch |
+| The platform earns income | Monthly income | SAR 500, per company or in total to confirm (Q3) | During the first 6 months |
+
+Repeat requests and customer ratings will also be tracked. Their targets can be set from the first months of real data.
 
 ## 8. Scope for v1
 The owner chose to launch **everything together** (2026-12-31), over starting with services only or a store only.
@@ -89,21 +87,21 @@ The owner chose to launch **everything together** (2026-12-31), over starting wi
 - Partners: joining the platform and receiving work routed by the owner
 - AI assistant in chat and as guidance around the platform
 
-**Out of scope (proposed):**
+**Out of scope:**
 - Operating outside Saudi Arabia (planned for later)
-- Partners selling directly to customers without the owner in between
-- Native iOS and Android apps, if a mobile-friendly website is enough (Q6)
+- Partners selling directly to customers without the owner in between **(proposed)**
+- Native iOS and Android apps (planned for later)
 
 Development can still be split into parts that are built and tested one after another before the single launch.
 
 ## 9. Constraints
 | Type | Constraint |
 |---|---|
-| Budget | Not set (Q2) |
-| Deadline | Not set (Q2) |
+| Budget | Cost-effective: prefer low fixed costs and free or pay-as-you-go services. Running costs to be estimated in phase 04 |
+| Deadline | The owner would like about one month; what that covers is open (Q2) |
 | Team | Starts small and grows with team members and partners |
 | Compliance / legal | A Saudi online store must be [added to the commercial registration](https://help.salla.sa/en/article/merchant-ecommerce-obligations/g0cbvwqncrfmptexs580y6f7). VAT invoicing, data protection, payments to partners and used-device rules to be checked in phase 02 |
-| Platforms | Web customer portal and admin portal. Mobile apps to decide (Q6) |
+| Platforms | Responsive web app for the customer and admin portals |
 | Other | Must be able to add countries, currencies and languages later |
 
 ## 10. Assumptions & riskiest assumption
@@ -115,16 +113,16 @@ together raises the cost of finding this out late, so A1 should be tested with a
 | A1 | Companies and schools want one provider for repair, supply and projects | Trial with a first organisation, plus interviews |
 | A2 | Individuals will pay for help through chat | Offer a small set of fixed-price fixes and measure completed payments |
 | A3 | Reliable partners will accept routed work at a margin that suits both sides | Talk to technicians in Riyadh |
-| A4 | The full scope can be built and run within the budget and team | Estimate after requirements (phase 03) and compare with Q2 |
+| A4 | The full scope can be built and run within the budget and team | Estimate after requirements (phase 03) and compare with the budget and date |
 | A5 | A small team can answer paid requests fast enough | Publish working hours and measure response time in the trial |
 
 ## 11. Open questions
 | # | Question | Owner | Status |
 |---|---|---|---|
 | Q1 | What do we build first? | Moaaz | Decided: everything together |
-| Q2 | What are the budget and target launch date? | Moaaz | Open |
-| Q3 | What targets and dates for the KPIs in section 7? | Moaaz | Open |
-| Q4 | Arabic and English together at launch? | Moaaz | Open |
+| Q2 | What should be ready in one month, and when is the full launch? | Moaaz | Open |
+| Q3 | Is the SAR 500 monthly income per company or in total? | Moaaz | Open |
+| Q4 | Arabic and English together at launch? | Moaaz | Decided: yes |
 | Q5 | How do target customers handle this today, and what does it cost them? | Phase 02 | Open |
-| Q6 | Is a mobile-friendly website enough for v1, or are apps needed? | Moaaz | Open |
-| Q7 | Is the business model in section 6 accepted? | Moaaz | Open |
+| Q6 | Is a mobile-friendly website enough for v1, or are apps needed? | Moaaz | Decided: responsive web app first |
+| Q7 | Is the business model in section 6 accepted? | Moaaz | Decided: yes |
