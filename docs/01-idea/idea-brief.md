@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.5 |
+| Version | 1.6 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
 | Status | In review |
@@ -73,14 +73,14 @@ No request reaches partners until the owner accepts it. For each accepted job, t
 ## 6. Business model
 Confirmed by the owner:
 
-| Who | Pays for |
-|---|---|
-| Individuals | Free account, pay per fix, service or product |
-| Companies and schools | Free account, quote per project, optional monthly plan or yearly contract |
-| Partners | A subscription to join, plus a small margin the platform keeps on each routed job. Amounts are set in phase 03 |
+| Who | Subscription | What they pay for |
+|---|---|---|
+| Individuals | None. The account and sending any request are free | What they buy, and each fix or service |
+| Companies and schools | Optional monthly plan or yearly contract | The plan, plus a quote per project and anything above the plan's limits |
+| Partners | Required, monthly, after a free first month | The subscription, plus a small margin the platform keeps on each job |
 
 Company plans have usage limits. Each plan includes a set amount of services, for example maintenance visits,
-consulting or support requests. The plan contents, limits and prices are defined in phase 03.
+consulting or support requests. Prices, limits and the partner margin are set in phase 03.
 
 **Payment methods:** cash, Apple Pay, debit and credit cards, Tabby and Tamara.
 
@@ -107,7 +107,7 @@ The owner chose to launch **everything together** (2026-12-31), over starting wi
 - Online store for laptops, desktops, printers, parts and related items
 - Buying devices and parts from customers, who submit items for the owner to check and answer
 - Requests for items that are not in the store
-- Company plans with usage limits
+- Company plans with usage limits, and partner subscriptions
 - Delivery or shop handover, and the payment methods in section 6
 - Partners: joining the platform and receiving work the owner assigns or publishes to the partner job market
 - AI assistant in chat and as guidance around the platform
