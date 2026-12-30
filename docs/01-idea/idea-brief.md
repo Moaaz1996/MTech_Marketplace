@@ -42,7 +42,7 @@ Local IT maintenance companies have not been compared yet.
 **One sentence:** MTech Marketplace helps companies, schools and individuals fix, maintain, buy and sell their computer
 equipment in one place, through one accountable provider, unlike separate shops, technicians and suppliers.
 
-Key capabilities (the full vision; section 8 covers what comes first):
+Key capabilities:
 1. Paid support through platform chat
 2. Service requests, such as formatting, maintenance and IT projects, with a price or quote
 3. Selling laptops, desktops, printers, parts and related items
@@ -78,17 +78,23 @@ The KPIs are **(proposed)**. Targets and dates are for the owner to set (Q3).
 | Work is done well | Average customer rating | To set | To set |
 
 ## 8. Scope for v1
-**Not decided yet (Q1).** The full vision in section 4 stays the goal in every option:
+The owner chose to launch **everything together** (2026-12-31), over starting with services only or a store only.
 
-| Option | First version contains | Trade-off |
-|---|---|---|
-| A. Service requests and quotes (recommended) | Paid support, repairs, projects and device quotes | Store and partner portal come later |
-| B. Online store | Laptops, printers and parts with checkout | Needs stock or suppliers from the start |
-| C. Everything together | Store, services, partners and buyback | Longest and most expensive to build |
+**In scope:**
+- Customer portal for individuals and companies
+- Admin portal to manage and configure the platform
+- Paid support through chat, service requests and quotes for projects
+- Online store for laptops, desktops, printers, parts and related items
+- Buying devices and parts from customers
+- Partners: joining the platform and receiving work routed by the owner
+- AI assistant in chat and as guidance around the platform
 
-**In scope:** to complete after Q1. The customer portal and admin portal are needed in every option.
+**Out of scope (proposed):**
+- Operating outside Saudi Arabia (planned for later)
+- Partners selling directly to customers without the owner in between
+- Native iOS and Android apps, if a mobile-friendly website is enough (Q6)
 
-**Out of scope:** to complete after Q1. Operating outside Saudi Arabia is planned for later.
+Development can still be split into parts that are built and tested one after another before the single launch.
 
 ## 9. Constraints
 | Type | Constraint |
@@ -101,19 +107,21 @@ The KPIs are **(proposed)**. Targets and dates are for the owner to set (Q3).
 | Other | Must be able to add countries, currencies and languages later |
 
 ## 10. Assumptions & riskiest assumption
-**Riskiest:** A1. If organisations will not move this work to one platform, the main goal fails.
+**Riskiest:** A1. If organisations will not move this work to one platform, the main goal fails. Launching everything
+together raises the cost of finding this out late, so A1 should be tested with a real organisation before the launch.
 
 | # | Assumption | How we'll validate |
 |---|---|---|
 | A1 | Companies and schools want one provider for repair, supply and projects | Trial with a first organisation, plus interviews |
 | A2 | Individuals will pay for help through chat | Offer a small set of fixed-price fixes and measure completed payments |
 | A3 | Reliable partners will accept routed work at a margin that suits both sides | Talk to technicians in Riyadh |
-| A4 | A small team can answer paid requests fast enough | Publish working hours and measure response time in the trial |
+| A4 | The full scope can be built and run within the budget and team | Estimate after requirements (phase 03) and compare with Q2 |
+| A5 | A small team can answer paid requests fast enough | Publish working hours and measure response time in the trial |
 
 ## 11. Open questions
 | # | Question | Owner | Status |
 |---|---|---|---|
-| Q1 | What do we build first: option A, B or C? | Moaaz | Open |
+| Q1 | What do we build first? | Moaaz | Decided: everything together |
 | Q2 | What are the budget and target launch date? | Moaaz | Open |
 | Q3 | What targets and dates for the KPIs in section 7? | Moaaz | Open |
 | Q4 | Arabic and English together at launch? | Moaaz | Open |
