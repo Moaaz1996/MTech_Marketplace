@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.0 |
+| Version | 1.1 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
 | Status | In review |
@@ -65,8 +65,8 @@ Confirmed by the owner, except the partner row, which is **(proposed)**:
 | Companies and schools | Free account, quote per project, optional monthly plan or yearly contract |
 | Partners | Free to join at first; the platform keeps a margin on routed jobs |
 
-Company plans have usage limits. Each plan includes a set amount of services such as maintenance, toner supply or other
-help. The plan contents, limits and prices are defined in phase 03.
+Company plans have usage limits. Each plan includes a set amount of services, for example maintenance visits,
+consulting or support requests. The plan contents, limits and prices are defined in phase 03.
 
 **Payment methods:** cash, Apple Pay, debit and credit cards, Tabby and Tamara.
 
