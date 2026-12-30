@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 0.2 |
+| Version | 0.3 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
 | Status | Draft |
@@ -62,8 +62,15 @@ Confirmed by the owner, except the partner row, which is **(proposed)**:
 | Who | Pays for |
 |---|---|
 | Individuals | Free account, pay per fix, service or product |
-| Companies and schools | Free account, quote per project, optional monthly care plan or yearly contract |
+| Companies and schools | Free account, quote per project, optional monthly plan or yearly contract |
 | Partners | Free to join at first; the platform keeps a margin on routed jobs |
+
+Company plans have usage limits. Each plan includes a set amount of services such as maintenance, toner supply or other
+help. The plan contents, limits and prices are defined in phase 03.
+
+**Payment methods:** cash, Apple Pay, debit and credit cards, Tabby and Tamara.
+
+**Handover:** delivery or in person at the shop, for both selling and buying.
 
 Team members and partners may join by contract, salary, commission or a subscription with conditions.
 
@@ -71,7 +78,8 @@ Team members and partners may join by contract, salary, commission or a subscrip
 | Goal | KPI | Target | By when |
 |---|---|---|---|
 | Companies use the platform to get services | Companies using the platform | 50 | 6 months after launch |
-| The platform earns income | Monthly income | SAR 500, per company or in total to confirm (Q3) | During the first 6 months |
+| The platform earns income | Total monthly income | At least SAR 5,000 | During the first 6 months |
+| Paid support works | Monthly income from paid fixes | SAR 500 | During the first 6 months |
 
 Repeat requests and customer ratings will also be tracked. Their targets can be set from the first months of real data.
 
@@ -84,6 +92,8 @@ The owner chose to launch **everything together** (2026-12-31), over starting wi
 - Paid support through chat, service requests and quotes for projects
 - Online store for laptops, desktops, printers, parts and related items
 - Buying devices and parts from customers
+- Company plans with usage limits
+- Delivery or shop handover, and the payment methods in section 6
 - Partners: joining the platform and receiving work routed by the owner
 - AI assistant in chat and as guidance around the platform
 
@@ -100,7 +110,7 @@ Development can still be split into parts that are built and tested one after an
 | Budget | Cost-effective: prefer low fixed costs and free or pay-as-you-go services. Running costs to be estimated in phase 04 |
 | Deadline | The owner would like about one month; what that covers is open (Q2) |
 | Team | Starts small and grows with team members and partners |
-| Compliance / legal | A Saudi online store must be [added to the commercial registration](https://help.salla.sa/en/article/merchant-ecommerce-obligations/g0cbvwqncrfmptexs580y6f7). VAT invoicing, data protection, payments to partners and used-device rules to be checked in phase 02 |
+| Compliance / legal | A Saudi online store must be [added to the commercial registration](https://help.salla.sa/en/article/merchant-ecommerce-obligations/g0cbvwqncrfmptexs580y6f7). VAT invoicing, data protection, payments to partners, used-device rules and the approval terms of payment providers to be checked in phase 02 |
 | Platforms | Responsive web app for the customer and admin portals |
 | Other | Must be able to add countries, currencies and languages later |
 
@@ -121,7 +131,7 @@ together raises the cost of finding this out late, so A1 should be tested with a
 |---|---|---|---|
 | Q1 | What do we build first? | Moaaz | Decided: everything together |
 | Q2 | What should be ready in one month, and when is the full launch? | Moaaz | Open |
-| Q3 | Is the SAR 500 monthly income per company or in total? | Moaaz | Open |
+| Q3 | What are the income targets? | Moaaz | Decided: SAR 5,000 total, including SAR 500 from fixes |
 | Q4 | Arabic and English together at launch? | Moaaz | Decided: yes |
 | Q5 | How do target customers handle this today, and what does it cost them? | Phase 02 | Open |
 | Q6 | Is a mobile-friendly website enough for v1, or are apps needed? | Moaaz | Decided: responsive web app first |
