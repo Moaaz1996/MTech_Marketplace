@@ -2,10 +2,10 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.2 |
+| Version | 1.3 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
-| Status | Draft |
+| Status | In review |
 
 Everything here comes from the owner, or is linked to a source, unless it is listed as an open question or assumption.
 
@@ -62,7 +62,7 @@ Confirmed by the owner:
 |---|---|
 | Individuals | Free account, pay per fix, service or product |
 | Companies and schools | Free account, quote per project, optional monthly plan or yearly contract |
-| Partners | A subscription to join. Whether the platform also keeps a margin on routed jobs is open (Q8) |
+| Partners | A subscription to join, plus a small margin the platform keeps on each routed job. Amounts are set in phase 03 |
 
 Company plans have usage limits. Each plan includes a set amount of services, for example maintenance visits,
 consulting or support requests. The plan contents, limits and prices are defined in phase 03.
@@ -121,7 +121,7 @@ together raises the cost of finding this out late, so A1 should be tested with a
 |---|---|---|
 | A1 | Companies and schools want one provider for repair, supply and projects | Trial with a first organisation, plus interviews |
 | A2 | Individuals will pay for help through chat | Offer a small set of fixed-price fixes and measure completed payments |
-| A3 | Reliable partners will pay a subscription to receive routed work | Ask technicians in Riyadh what they would pay, and for how much work |
+| A3 | Reliable partners will pay a subscription and a small margin to receive routed work | Ask technicians in Riyadh what they would pay, and for how much work |
 | A4 | The full scope can be built and run within the budget and team | Estimate after requirements (phase 03) and compare with the budget and date |
 | A5 | A small team can answer paid requests fast enough | Publish working hours and measure response time in the trial |
 
@@ -135,4 +135,4 @@ together raises the cost of finding this out late, so A1 should be tested with a
 | Q5 | How do target customers handle this today, and what does it cost them? | Phase 02 | Carried to phase 02 |
 | Q6 | Is a mobile-friendly website enough for v1, or are apps needed? | Moaaz | Decided: responsive web app first |
 | Q7 | Is the business model in section 6 accepted? | Moaaz | Decided: yes |
-| Q8 | Does the platform also keep a margin on each job routed to a partner? | Moaaz | Open |
+| Q8 | Does the platform also keep a margin on each job routed to a partner? | Moaaz | Decided: yes, a small margin on top of the subscription |
