@@ -2,12 +2,12 @@
 
 | Field | Value |
 |---|---|
-| Version | 0.3 |
+| Version | 1.0 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
-| Status | Draft |
+| Status | In review |
 
-Items marked **(proposed)** are suggestions the owner has not confirmed yet. Everything else comes from the owner,
+Items marked **(proposed)** are suggestions the owner accepts by merging this brief. Everything else comes from the owner,
 except where a source is linked.
 
 ## 1. Problem
@@ -108,7 +108,7 @@ Development can still be split into parts that are built and tested one after an
 | Type | Constraint |
 |---|---|
 | Budget | Cost-effective: prefer low fixed costs and free or pay-as-you-go services. Running costs to be estimated in phase 04 |
-| Deadline | The owner would like about one month; what that covers is open (Q2) |
+| Deadline | Launch date to be set after technical design (phase 04), when the amount of work is known |
 | Team | Starts small and grows with team members and partners |
 | Compliance / legal | A Saudi online store must be [added to the commercial registration](https://help.salla.sa/en/article/merchant-ecommerce-obligations/g0cbvwqncrfmptexs580y6f7). VAT invoicing, data protection, payments to partners, used-device rules and the approval terms of payment providers to be checked in phase 02 |
 | Platforms | Responsive web app for the customer and admin portals |
@@ -130,9 +130,9 @@ together raises the cost of finding this out late, so A1 should be tested with a
 | # | Question | Owner | Status |
 |---|---|---|---|
 | Q1 | What do we build first? | Moaaz | Decided: everything together |
-| Q2 | What should be ready in one month, and when is the full launch? | Moaaz | Open |
+| Q2 | When is the launch? | Moaaz | Decided: set the date after technical design (phase 04) |
 | Q3 | What are the income targets? | Moaaz | Decided: SAR 5,000 total, including SAR 500 from fixes |
 | Q4 | Arabic and English together at launch? | Moaaz | Decided: yes |
-| Q5 | How do target customers handle this today, and what does it cost them? | Phase 02 | Open |
+| Q5 | How do target customers handle this today, and what does it cost them? | Phase 02 | Carried to phase 02 |
 | Q6 | Is a mobile-friendly website enough for v1, or are apps needed? | Moaaz | Decided: responsive web app first |
 | Q7 | Is the business model in section 6 accepted? | Moaaz | Decided: yes |
