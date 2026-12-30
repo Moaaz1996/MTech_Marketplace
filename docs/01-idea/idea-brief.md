@@ -86,7 +86,7 @@ consulting or support requests. Prices, limits and the partner margin are set in
 
 **Handover:** delivery or in person at the shop, for both selling and buying.
 
-Team members and partners may join by contract, salary, commission or a subscription with conditions.
+Team members may join by contract, salary or commission. Partners join by subscription, with conditions.
 
 ## 7. Goals & success metrics
 | Goal | KPI | Target | By when |
