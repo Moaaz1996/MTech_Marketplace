@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.3 |
+| Version | 1.4 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
 | Status | In review |
@@ -50,6 +50,19 @@ Key capabilities:
 6. A place for partners to join and deliver work
 7. An AI assistant that guides users in chat and around the platform
 
+**How the marketplace runs:** the owner manages it and is the only seller and the only buyer. Users never trade with each
+other. Everything arrives in the admin portal:
+
+| A user wants to | What the user does | What the owner does |
+|---|---|---|
+| Buy an item in the store | Orders it | Fulfils the order |
+| Buy an item that is not in the store | Sends a request through a guided process | Reviews and manages the request |
+| Sell an item | Adds the item and its details | Checks it and answers |
+| Get a service | Sends a service request | Does the work or routes it to a partner |
+
+The owner routes a job by choosing a partner. A second way is being considered (Q9): partners see the request in their own
+area, and the first to accept gets the work.
+
 ## 5. Value proposition & differentiation
 - **All in one place:** one account and one request path for every computer need.
 - **One accountable provider:** the owner deals with the customer and routes work to partners when needed.
@@ -90,7 +103,8 @@ The owner chose to launch **everything together** (2026-12-31), over starting wi
 - Admin portal to manage and configure the platform
 - Paid support through chat, service requests and quotes for projects
 - Online store for laptops, desktops, printers, parts and related items
-- Buying devices and parts from customers
+- Buying devices and parts from customers, who submit items for the owner to check and answer
+- Requests for items that are not in the store
 - Company plans with usage limits
 - Delivery or shop handover, and the payment methods in section 6
 - Partners: joining the platform and receiving work routed by the owner
@@ -98,7 +112,7 @@ The owner chose to launch **everything together** (2026-12-31), over starting wi
 
 **Out of scope:**
 - Operating outside Saudi Arabia (planned for later)
-- Partners selling directly to customers without the owner in between
+- Users or partners selling directly to each other or to customers without the owner in between
 - Native iOS and Android apps (planned for later)
 
 Development can still be split into parts that are built and tested one after another before the single launch.
@@ -136,3 +150,4 @@ together raises the cost of finding this out late, so A1 should be tested with a
 | Q6 | Is a mobile-friendly website enough for v1, or are apps needed? | Moaaz | Decided: responsive web app first |
 | Q7 | Is the business model in section 6 accepted? | Moaaz | Decided: yes |
 | Q8 | Does the platform also keep a margin on each job routed to a partner? | Moaaz | Decided: yes, a small margin on top of the subscription |
+| Q9 | Can partners also claim jobs, with the first to accept getting the work, or does the owner always assign them? | Moaaz | Open. Can be settled in phase 03 |
