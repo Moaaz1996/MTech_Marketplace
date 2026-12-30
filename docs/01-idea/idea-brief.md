@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.4 |
+| Version | 1.5 |
 | Date | 2026-12-31 |
 | Owner | Moaaz |
 | Status | In review |
@@ -58,10 +58,12 @@ other. Everything arrives in the admin portal:
 | Buy an item in the store | Orders it | Fulfils the order |
 | Buy an item that is not in the store | Sends a request through a guided process | Reviews and manages the request |
 | Sell an item | Adds the item and its details | Checks it and answers |
-| Get a service | Sends a service request | Does the work or routes it to a partner |
+| Get a service | Sends a service request | Reviews and accepts it first, then does the work or routes it |
 
-The owner routes a job by choosing a partner. A second way is being considered (Q9): partners see the request in their own
-area, and the first to accept gets the work.
+No request reaches partners until the owner accepts it. For each accepted job, the owner then chooses one of two ways:
+
+1. **Assign:** send it to a chosen partner.
+2. **Publish:** add it to the partner job market, where the first partner to accept gets the work.
 
 ## 5. Value proposition & differentiation
 - **All in one place:** one account and one request path for every computer need.
@@ -107,7 +109,7 @@ The owner chose to launch **everything together** (2026-12-31), over starting wi
 - Requests for items that are not in the store
 - Company plans with usage limits
 - Delivery or shop handover, and the payment methods in section 6
-- Partners: joining the platform and receiving work routed by the owner
+- Partners: joining the platform and receiving work the owner assigns or publishes to the partner job market
 - AI assistant in chat and as guidance around the platform
 
 **Out of scope:**
@@ -150,4 +152,4 @@ together raises the cost of finding this out late, so A1 should be tested with a
 | Q6 | Is a mobile-friendly website enough for v1, or are apps needed? | Moaaz | Decided: responsive web app first |
 | Q7 | Is the business model in section 6 accepted? | Moaaz | Decided: yes |
 | Q8 | Does the platform also keep a margin on each job routed to a partner? | Moaaz | Decided: yes, a small margin on top of the subscription |
-| Q9 | Can partners also claim jobs, with the first to accept getting the work, or does the owner always assign them? | Moaaz | Open. Can be settled in phase 03 |
+| Q9 | How do jobs reach partners? | Moaaz | Decided: the owner accepts each request, then assigns it or publishes it for the first partner to accept |
