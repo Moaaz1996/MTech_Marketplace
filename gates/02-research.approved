@@ -5,5 +5,5 @@ revision: 1                  # bump on every merged change request (CR) touching
 deliverables:
   - docs/02-research/market-research.md
 prepared_by: market-analyst
-pull_request: <PR URL>
+pull_request: https://github.com/Moaaz1996/MTech_Marketplace/pull/3
 conditions: none             # or: conditions the owner attached to the approval
