@@ -152,7 +152,7 @@ because VAT would then come out of the same amount.
 | RULE-033 | A device must be refused if it is locked, its serial number is missing or altered, or it is reported stolen | Proposed | Buying | Firmware password unknown → refused | Accessories without serial numbers |
 | RULE-034 | The seller must be paid only after inspection, signature and acceptance of the final offer | Proposed | Buying | Photos accepted, item not seen → no payment | None |
 | RULE-035 | Every storage device must be wiped before resale, with a record of date, method and person. If wiping fails, the disk must be destroyed or removed | Proposed | Buying | No wipe record → item cannot be listed | Items that store no data |
-| RULE-036 | A used item must not be listed below its lowest safe price: `(cost + minimum profit) ÷ (1 ÷ (1 + VAT rate) − payment fee rate)`, rounded up to a whole riyal. VAT rate is 0 before registration. Cost includes purchase, parts, testing and pickup | Owner to set, decision D3 | Used items | Sample values: cost 800, profit 160, VAT 15%, fee 6% → SAR 1,186. Before VAT registration → SAR 1,022 | The owner may override with a written reason, which is logged |
+| RULE-036 | A used item must not be listed below its lowest safe price: `(cost + minimum profit) ÷ (1 ÷ (1 + VAT rate) − payment fee rate)`, rounded up to a whole riyal. VAT rate is 0 before registration. Cost includes purchase, parts, testing and pickup | Owner (minimum profit), Proposed (formula) | Used items | Sample values: cost 800, profit 100, VAT 15%, fee 6% → SAR 1,112. Before VAT registration → SAR 958 | The owner may override with a written reason, which is logged |
 | RULE-037 | Selling old equipment and buying new must be two documents: a purchase from the customer and a sale to them. The tax on the sale must be on its full price | Proposed, accountant to confirm | Lab renewal | New lab 50,000 and old lab 8,000 → invoice shows 50,000 | None |
 
 The minimum-profit values are kept in the admin settings and **not in this public repository**, so that sellers and
@@ -298,7 +298,7 @@ company, SMS and email, AI provider, hosting, accountant and lawyer.
 |---|---|---|---|---|
 | D1 | Company plan prices and limits (section 6.3) | Moaaz | Before phase 03 is approved | Decided 2026-12-31: three packages and a per-device plan. The per-device amounts are proposed |
 | D2 | Partner subscription and margin (RULE-039, RULE-040) | Moaaz | Before phase 03 is approved | Decided 2027-01-01: companies only, SAR 199 a month, 15% of the first SAR 1,000 of a job and 10% of the rest |
-| D3 | Minimum profit on used items (RULE-036) | Moaaz | Before phase 03 is approved | Waiting |
+| D3 | Minimum profit on used items (RULE-036) | Moaaz | Before phase 03 is approved | Decided 2027-01-01. The values are kept outside this public repository |
 | D4 | Are the rules marked Proposed right? | Moaaz | Before stories are written | Waiting |
 | Q1 | VAT timing, VAT on used items, partner jobs and lab renewals | Accountant | Before those parts are built | Open |
 | Q2 | Can partners be paid as suppliers without a payments licence? | Lawyer | Before those parts are built | Open |
