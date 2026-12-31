@@ -71,7 +71,7 @@ payment.
 | FR-023 | The system shall let the owner assign a job to a partner, publish it or do it themselves, and return unanswered jobs | F-07 | Must | BR-010, RULE-042, RULE-043, RULE-045, RULE-050 | Unanswered jobs return on time |
 | FR-024 | The system shall show eligible partners a job market and give each job to the first who accepts | F-07 | Must | BR-010, RULE-044, RULE-046, RULE-079 | Exactly one winner |
 | FR-025 | The system shall let the partner update a job, add notes and completion photos, and report problems | F-07 | Must | BR-010, RULE-008, RULE-046 | Customer sees each status |
-| FR-026 | The system shall calculate the margin and partner pay, and record payouts and holds | F-07 | Must | BR-009, RULE-040, RULE-041, RULE-048, RULE-049, RULE-080 | SAR 200 job at 10% → SAR 180 |
+| FR-026 | The system shall calculate the margin and partner pay, and record payouts and holds | F-07 | Must | BR-009, RULE-040, RULE-041, RULE-048, RULE-049, RULE-080 | SAR 200 job → partner SAR 170; SAR 2,000 job → SAR 1,750 |
 | FR-027 | The system shall take payment by Apple Pay, cards, Tabby and Tamara, and let permitted people record cash | F-08 | Must | BR-013, RULE-052 to RULE-055 | One order for a repeated click |
 | FR-028 | The system shall issue invoices and credit notes in Arabic, with English optional | F-08 | Must | BR-014, RULE-056, RULE-059 | Contains every required field |
 | FR-029 | The system shall apply VAT from the registration date and alert the owner near the thresholds | F-08 | Must | BR-014, RULE-057, RULE-058 | No VAT before the date |

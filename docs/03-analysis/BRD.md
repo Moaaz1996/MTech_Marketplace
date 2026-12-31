@@ -162,8 +162,8 @@ competitors cannot read them.
 | ID | Rule | Basis | Applies to | Example | Exception |
 |---|---|---|---|---|---|
 | RULE-038 | Only a registered company may be a partner, and the owner must approve it before it sees any job. Approval needs commercial registration, bank account, skills, service area, a list of technicians with valid work documents, and a signed partner agreement. An individual technician may only join the owner's own team | Owner | Partners | Expired work permit → that technician cannot be sent | None |
-| RULE-039 | The first month must be free, once per commercial registration. Then the subscription is SAR 99 a month (setting) | Owner (model), decision D2 (amount) | Partners | Same registration joins again → no second free month | The owner may extend the free month |
-| RULE-040 | The platform must keep 10% (setting) of the job price before VAT. The partner must see the job price, the margin and the amount they will receive before accepting | Owner (model), decision D2 (amount) | Jobs | Job SAR 200 → partner receives SAR 180 | None |
+| RULE-039 | The first month must be free, once per commercial registration. Then the subscription is SAR 199 a month (setting) | Owner | Partners | Same registration joins again → no second free month | The owner may extend the free month |
+| RULE-040 | The platform must keep 15% of the first SAR 1,000 of the job price and 10% of the rest (settings), both before VAT. The partner must see the job price, the margin and the amount they will receive before accepting | Owner | Jobs | Job SAR 200 → platform 30, partner 170. Job SAR 2,000 → platform 250, partner 1,750 | None |
 | RULE-041 | The margin in force when a partner accepts a job must stay the same for that job | Proposed | Jobs | Setting changes later → accepted jobs unchanged | None |
 | RULE-042 | The owner must assign an accepted job to one partner, publish it, or do it themselves | Owner | Jobs | Assigned job is not on the job market | None |
 | RULE-043 | An assigned partner must accept or decline within 2 working hours (setting). Otherwise the job returns to the owner | Proposed | Jobs | No answer → owner alerted | None |
@@ -177,7 +177,7 @@ competitors cannot read them.
 | RULE-051 | A valid warranty claim on a partner's work must go back to that partner without extra pay. If they cannot do it, the owner must still fulfil the warranty | Proposed | Warranty | Partner has left → owner assigns another | The fault is not from the partner's work |
 | RULE-078 | The partner agreement must forbid offering or accepting direct work from platform customers, and state the penalty. A confirmed breach must suspend the partner | Proposed, wording by a lawyer | Partners | Customer reports a private offer → owner reviews and suspends | A customer the partner can prove it already served |
 | RULE-079 | A new partner must be offered only jobs from individuals until the owner marks it as trusted. Jobs from companies must be visible only to trusted partners and the owner's team | Proposed | Jobs | New partner opens the job market → no company jobs listed | The owner may assign one directly |
-| RULE-080 | Before the platform is VAT registered, the partner's pay must include any VAT the partner charges. After registration, the partner's VAT is added on top against a valid tax invoice | Proposed, accountant to confirm | Payouts | Pay SAR 180 → before registration total 180; after it 207 with a tax invoice | A partner not registered for VAT adds none |
+| RULE-080 | Before the platform is VAT registered, the partner's pay must include any VAT the partner charges. After registration, the partner's VAT is added on top against a valid tax invoice | Proposed, accountant to confirm | Payouts | Pay SAR 170 → before registration total 170; after it 195.50 with a tax invoice | A partner not registered for VAT adds none |
 
 ### 6.7 Payments, invoices and tax
 | ID | Rule | Basis | Applies to | Example | Exception |
@@ -297,7 +297,7 @@ company, SMS and email, AI provider, hosting, accountant and lawyer.
 | # | Question | Owner | Due | Answer |
 |---|---|---|---|---|
 | D1 | Company plan prices and limits (section 6.3) | Moaaz | Before phase 03 is approved | Decided 2026-12-31: three packages and a per-device plan. The per-device amounts are proposed |
-| D2 | Partner subscription and margin (RULE-039, RULE-040) | Moaaz | Before phase 03 is approved | Partners are companies only (decided). Amounts waiting: the values shown are being revised |
+| D2 | Partner subscription and margin (RULE-039, RULE-040) | Moaaz | Before phase 03 is approved | Decided 2027-01-01: companies only, SAR 199 a month, 15% of the first SAR 1,000 of a job and 10% of the rest |
 | D3 | Minimum profit on used items (RULE-036) | Moaaz | Before phase 03 is approved | Waiting |
 | D4 | Are the rules marked Proposed right? | Moaaz | Before stories are written | Waiting |
 | Q1 | VAT timing, VAT on used items, partner jobs and lab renewals | Accountant | Before those parts are built | Open |
