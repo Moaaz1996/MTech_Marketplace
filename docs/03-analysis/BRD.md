@@ -99,7 +99,7 @@ mobile apps, remote monitoring of company devices, loyalty points, software code
 ### 6.3 Company plans
 | ID | Rule | Basis | Applies to | Example | Exception |
 |---|---|---|---|---|---|
-| RULE-015 | Plans at launch must have the prices and limits in the table below (settings) | Proposed, decision D1 | Plans | Business plan: SAR 900 | Yearly contracts are made by quote |
+| RULE-015 | A company must be able to choose one of three packages or the per-device plan, with the prices and limits below (settings) | Owner (both types, package amounts), Proposed (per-device amounts) | Plans | Business package: SAR 900. Per-device plan with 30 devices: SAR 1,500 | Yearly contracts are made by quote |
 | RULE-016 | An accepted request must use one unit of the matching limit. A declined or cancelled request, or a warranty repair, must use none | Proposed | Plans | Declined request → unit returned | None |
 | RULE-017 | When a limit is used up, the customer must see and approve the price before an extra request goes ahead | Owner | Plans | 11th remote request on Business → price shown | None |
 | RULE-018 | Unused units must not carry over to the next period | Proposed | Plans | 3 unused requests on day 30 → counter resets | None |
@@ -107,14 +107,27 @@ mobile apps, remote monitoring of company devices, loyalty points, software code
 | RULE-020 | A plan must renew automatically only if the customer agreed to it. A reminder must be sent 7 days (setting) before, with an easy way to refuse | Law (notice), Proposed (7 days) | Plans, partners | No agreement → plan ends | None |
 | RULE-021 | If a renewal payment fails, the plan must continue for 7 days (setting), then pause. A paused plan accepts requests only at the normal price | Proposed | Plans | Day 8 unpaid → paused | None |
 | RULE-022 | An upgrade must start immediately for the price difference and with the higher limits. A downgrade must start at the next period | Proposed | Plans | Basic to Business mid-month → pays SAR 410 | None |
+| RULE-077 | The per-device plan must cover only devices on the company's list, with at least 10 (setting). Added devices must be charged at the full monthly price at once and raise the limits. Removed devices must lower the price from the next period | Proposed | Per-device plan | 10 to 12 devices mid-month → pays SAR 100 now, and remote requests rise from 5 to 6 | None |
 
-**Proposed plans (decision D1)**
+**Packages (decision D1, chosen by the owner)**
 
-| Plan | Price a month | Remote requests | On-site visits (up to 2 hours each) | Consulting |
+| Package | Price a month | Remote requests | On-site visits (up to 2 hours each) | Consulting |
 |---|---|---|---|---|
 | Basic | SAR 490 | 5 | 1 | None |
 | Business | SAR 900 | 10 | 2 | 1 hour |
 | Plus | SAR 1,690 | 20 | 4 | 2 hours |
+
+**Per-device plan (type chosen by the owner, amounts proposed)**
+
+| Item | Value (settings) | 10 devices | 30 devices | 60 devices |
+|---|---|---|---|---|
+| Price a month | SAR 50 per device | SAR 500 | SAR 1,500 | SAR 3,000 |
+| Remote requests | 1 for every 2 devices, rounded down | 5 | 15 | 30 |
+| On-site visits (up to 2 hours each) | 1 for every 10 devices, rounded down | 1 | 3 | 6 |
+| Consulting | None | None | None | None |
+
+For comparison, one competitor's entry price of SAR 1,269 for 20 laptops and a printer is about SAR 60 per device
+([market research](../02-research/market-research.md#4-competitor-analysis)).
 
 Parts are never included. Prices are what the customer pays. After VAT registration, the owner decides whether to raise them,
 because VAT would then come out of the same amount.
@@ -237,6 +250,7 @@ competitors cannot read them.
 | EC-032 | A suspended customer has a paid order or valid warranty | Paid orders, refunds and warranty are still honoured | RULE-063 |
 | EC-033 | A delivery fails because nobody is there or the address is wrong | Customer is contacted and a new time is agreed; repeated failure returns the item and the owner decides | RULE-026 |
 | EC-034 | A list is empty: no orders, jobs, results or stock | A helpful message and a next step are shown | BR-017 |
+| EC-035 | A company on the per-device plan asks for help with a device not on its list | It may add the device or pay the normal price; no plan unit is used | RULE-077 |
 
 Checklist considered: empty/null, min/max/boundaries, duplicates, concurrency, timeouts & retries, partial failure,
 permissions/roles, time zones/dates (Saudi Arabia has no daylight saving), currency & rounding, localisation/RTL,
@@ -278,7 +292,7 @@ company, SMS and email, AI provider, hosting, accountant and lawyer.
 ## 12. Open questions
 | # | Question | Owner | Due | Answer |
 |---|---|---|---|---|
-| D1 | Company plan prices and limits (section 6.3) | Moaaz | Before phase 03 is approved | Waiting |
+| D1 | Company plan prices and limits (section 6.3) | Moaaz | Before phase 03 is approved | Decided 2026-12-31: three packages and a per-device plan. The per-device amounts are proposed |
 | D2 | Partner subscription and margin (RULE-039, RULE-040) | Moaaz | Before phase 03 is approved | Waiting |
 | D3 | Minimum profit on used items (RULE-036) | Moaaz | Before phase 03 is approved | Waiting |
 | D4 | Are the rules marked Proposed right? | Moaaz | Before stories are written | Waiting |

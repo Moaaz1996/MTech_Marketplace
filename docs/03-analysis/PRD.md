@@ -55,9 +55,9 @@ payment.
 | FR-007 | The system shall record agreement to start, extra-work approval, completion, and the customer's confirmation or problem report | F-02 | Must | BR-002, RULE-008, RULE-011, RULE-012 | No start without agreement |
 | FR-008 | The system shall let the owner create quotes with lines, versions, expiry and payment stages, and let customers approve or decline them | F-03 | Must | BR-004, RULE-009, RULE-010 | Only the latest valid version can be approved |
 | FR-009 | The system shall provide a "renew my lab" request that joins buying old devices, supplying new ones and installation | F-03 | Should | BR-004, RULE-037 | One request, with separate purchase and sale documents |
-| FR-010 | The system shall let a company buy, renew, change and cancel a plan | F-04 | Must | BR-005, RULE-015, RULE-019 to RULE-022 | Renewal only with agreement |
+| FR-010 | The system shall let a company buy, renew, change and cancel a package or a per-device plan | F-04 | Must | BR-005, RULE-015, RULE-019 to RULE-022, RULE-077 | Renewal only with agreement |
 | FR-011 | The system shall count plan use, show what is left, and price anything above the limits before it goes ahead | F-04 | Must | BR-005, RULE-016 to RULE-018 | Counter matches accepted requests |
-| FR-012 | The system shall let a company keep a list of its devices with their service history | F-04 | Should | BR-005 | Each closed job appears on its device |
+| FR-012 | The system shall let a company keep a list of its devices with their service history | F-04 | Must | BR-005, RULE-077 | Each closed job appears on its device |
 | FR-013 | The system shall let everyone search and filter store items by category, brand, price, condition and availability | F-05 | Must | BR-006, RULE-023, RULE-025 | Used items clearly marked |
 | FR-014 | The system shall provide a cart and checkout with stock hold, full price and order confirmation, and allow corrections | F-05 | Must | BR-006, RULE-023, RULE-024, RULE-067 | Never sells more than the stock |
 | FR-015 | The system shall let customers request an item that is not in the store and receive a quote | F-05 | Must | BR-007, RULE-027 | Not ordered before payment |
