@@ -74,7 +74,7 @@ payment.
 | FR-026 | The system shall calculate the margin and partner pay, and record payouts and holds | F-07 | Must | BR-009, RULE-040, RULE-041, RULE-048, RULE-049, RULE-080 | SAR 200 job → partner SAR 170; SAR 2,000 job → SAR 1,750 |
 | FR-027 | The system shall take payment by Apple Pay, cards, Tabby and Tamara, and let permitted people record cash | F-08 | Must | BR-013, RULE-052 to RULE-055 | One order for a repeated click |
 | FR-028 | The system shall issue invoices and credit notes in Arabic, with English optional | F-08 | Must | BR-014, RULE-056, RULE-059 | Contains every required field |
-| FR-029 | The system shall apply VAT from the registration date and alert the owner near the thresholds | F-08 | Must | BR-014, RULE-057, RULE-058 | No VAT before the date |
+| FR-029 | The system shall apply VAT from the registration date and alert the owner near the thresholds | F-08 | Must | BR-014, RULE-057, RULE-058, RULE-081 | No VAT before the date |
 | FR-030 | The system shall offer delivery or shop handover for sales and purchases, with fees, areas, times and status | F-09 | Must | BR-013, RULE-023, RULE-026 | Late orders can be cancelled |
 | FR-031 | The system shall create a warranty record for each product and service, and record the buyer's one-year agreement for used items | F-10 | Must | BR-015, RULE-060 to RULE-062 | Dates match the rules |
 | FR-032 | The system shall let customers claim warranty and let the owner repair, replace, redo, refund or decline with a reason | F-10 | Must | BR-015, RULE-051, RULE-063 | Partner work returns to that partner |

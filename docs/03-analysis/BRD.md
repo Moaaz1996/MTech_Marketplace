@@ -129,8 +129,7 @@ mobile apps, remote monitoring of company devices, loyalty points, software code
 For comparison, one competitor's entry price of SAR 1,269 for 20 laptops and a printer is about SAR 60 per device
 ([market research](../02-research/market-research.md#4-competitor-analysis)).
 
-Parts are never included. Prices are what the customer pays. After VAT registration, the owner decides whether to raise them,
-because VAT would then come out of the same amount.
+Parts are never included. All plan prices, and the partner subscription in RULE-039, are before VAT (RULE-081).
 
 ### 6.4 Store and item requests
 | ID | Rule | Basis | Applies to | Example | Exception |
@@ -190,6 +189,7 @@ competitors cannot read them.
 | RULE-057 | No VAT must be charged or shown before the business is registered. From the registration date it must apply to the full price of every sale, used items included | Law | Tax | Order before the date → no VAT line | None |
 | RULE-058 | The owner must be alerted when sales in any 12 months reach 80% and 100% of SAR 187,500 and of SAR 375,000 | Proposed, from tax thresholds | Tax | SAR 300,000 → alert | None |
 | RULE-059 | Amounts must be in SAR with two decimals. Each line must be rounded half up, and totals must be the sum of the rounded lines | Proposed | All amounts | 10% of 199.95 = 19.995 → 20.00 | RULE-036 rounds up |
+| RULE-081 | Plan prices and the partner subscription must be set before VAT. While the business is VAT registered, VAT must be added, and the total with VAT must be the main price shown, with the price before VAT beside it | Proposed, displayed total from Law | Plans, partners | Business package 900 → shows SAR 1,035 including VAT (900 before VAT). Partner subscription 199 → SAR 228.85 | Not registered: only the set price is shown and charged |
 
 ### 6.8 Warranty, cancellation and refunds
 | ID | Rule | Basis | Applies to | Example | Exception |
