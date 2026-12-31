@@ -22,8 +22,8 @@ payment.
 | Individual | Verified personal account | Request, order, sell, pay, chat, rate, claim warranty |
 | Company member | Person in a company account | Same for the company; approving and paying only if permitted |
 | Company admin | Manages the company account | Members, permissions, plan, approvals, payments |
-| Partner | Approved technician or company | See and accept jobs, update them, see pay, manage technicians and subscription |
-| Staff | Works for the owner | Only what the owner permits |
+| Partner | Approved, registered company with one or more technicians | See and accept jobs, update them, see pay, manage technicians and subscription |
+| Staff | The owner's own team, including technicians | Only what the owner permits; technicians see only their own jobs |
 | Owner | Runs the platform | Everything, including settings and permissions |
 
 ## 4. Features
@@ -66,12 +66,12 @@ payment.
 | FR-018 | The system shall support a first offer, inspection checklist, final offer, seller verification, signature and payment record | F-06 | Must | BR-008, RULE-031 to RULE-034 | No payment before all steps |
 | FR-019 | The system shall record wiping, and move a bought item into stock only when wiping and testing are recorded | F-06 | Must | BR-008, RULE-035 | Blocked without a record |
 | FR-020 | The system shall calculate the lowest safe price and block a lower one unless the owner records a reason | F-06 | Must | BR-008, RULE-036 | Matches the BRD examples |
-| FR-021 | The system shall let partners apply with the required documents, and let the owner approve, decline, suspend or restore them | F-07 | Must | BR-009, RULE-038 | Expired documents block new work |
-| FR-022 | The system shall manage the free month, partner subscription, reminders and non-payment | F-07 | Must | BR-009, RULE-020, RULE-039, RULE-047 | One free month per identity |
+| FR-021 | The system shall let partners apply with the required documents, and let the owner approve, decline, suspend or restore them | F-07 | Must | BR-009, RULE-038, RULE-078 | Expired documents block new work |
+| FR-022 | The system shall manage the free month, partner subscription, reminders and non-payment | F-07 | Must | BR-009, RULE-020, RULE-039, RULE-047 | One free month per commercial registration |
 | FR-023 | The system shall let the owner assign a job to a partner, publish it or do it themselves, and return unanswered jobs | F-07 | Must | BR-010, RULE-042, RULE-043, RULE-045, RULE-050 | Unanswered jobs return on time |
-| FR-024 | The system shall show eligible partners a job market and give each job to the first who accepts | F-07 | Must | BR-010, RULE-044, RULE-046 | Exactly one winner |
+| FR-024 | The system shall show eligible partners a job market and give each job to the first who accepts | F-07 | Must | BR-010, RULE-044, RULE-046, RULE-079 | Exactly one winner |
 | FR-025 | The system shall let the partner update a job, add notes and completion photos, and report problems | F-07 | Must | BR-010, RULE-008, RULE-046 | Customer sees each status |
-| FR-026 | The system shall calculate the margin and partner pay, and record payouts and holds | F-07 | Must | BR-009, RULE-040, RULE-041, RULE-048, RULE-049 | SAR 200 job at 10% → SAR 180 |
+| FR-026 | The system shall calculate the margin and partner pay, and record payouts and holds | F-07 | Must | BR-009, RULE-040, RULE-041, RULE-048, RULE-049, RULE-080 | SAR 200 job at 10% → SAR 180 |
 | FR-027 | The system shall take payment by Apple Pay, cards, Tabby and Tamara, and let permitted people record cash | F-08 | Must | BR-013, RULE-052 to RULE-055 | One order for a repeated click |
 | FR-028 | The system shall issue invoices and credit notes in Arabic, with English optional | F-08 | Must | BR-014, RULE-056, RULE-059 | Contains every required field |
 | FR-029 | The system shall apply VAT from the registration date and alert the owner near the thresholds | F-08 | Must | BR-014, RULE-057, RULE-058 | No VAT before the date |
