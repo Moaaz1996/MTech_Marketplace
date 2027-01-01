@@ -18,6 +18,7 @@ Use `/phase status` to see where the project is, and `/phase next` to start the 
 
 Copied from [Moaaz1996/Agents](https://github.com/Moaaz1996/Agents) at commit
 [`91bc74f`](https://github.com/Moaaz1996/Agents/commit/91bc74f) with `scripts/bootstrap-product.sh`.
+Updated to [`8f86ea7`](https://github.com/Moaaz1996/Agents/commit/8f86ea7) on 2027-01-01.
 The copy does not update itself. To bring in later changes from Agents, open a normal pull request and
 update the commit above. The [Agents README](https://github.com/Moaaz1996/Agents#readme) has the full
 setup guide, including deployment settings.
